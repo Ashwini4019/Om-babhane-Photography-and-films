@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin · OB Photography</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111;
+      --card: #161311;
+      --line: rgba(255, 255, 255, 0.12);
+      --gold: #ffcc00;
+      --text: #fff;
+      --muted: rgba(255, 255, 255, 0.62);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Poppins, sans-serif;
+      font-weight: 300;
+    }
+    button, input, textarea { font-family: inherit; }
+    a { color: var(--gold); }
+    .topbar, .gate, main { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.1rem 0;
+    }
+    .brand {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.8rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .brand span { display: block; color: var(--gold); font-family: Poppins, sans-serif; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; }
+    .top-actions, .row-actions, .savebar { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    button, .linkish {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0.55rem 0.95rem;
+      border: 1px solid rgba(255, 204, 0, 0.7);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button.solid, .savebar button { background: var(--gold); color: #111; border-color: var(--gold); }
+    button.quiet { border-color: var(--line); color: var(--muted); }
+    button:disabled { opacity: 0.55; cursor: wait; }
+    .gate {
+      display: grid;
+      place-items: center;
+      min-height: calc(100vh - 5rem);
+    }
+    .card, .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+    .card { width: min(440px, 100%); padding: 1.6rem; }
+    h1, h2 {
+      margin: 0 0 0.4rem;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 500;
+    }
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 2rem; }
+    p.note { margin: 0 0 1rem; color: var(--muted); line-height: 1.6; }
+    label { display: block; margin: 0.85rem 0 0.35rem; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    input, textarea {
+      width: 100%;
+      padding: 0.8rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #100e0c;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+    textarea { min-height: 72px; resize: vertical; }
+    .error { min-height: 1.2rem; margin: 0.7rem 0 0; color: #ffb4b4; font-size: 0.85rem; }
+    main { display: grid; gap: 1rem; padding-bottom: 6.5rem; }
+    .panel { padding: 1.15rem; }
+    .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+    .preview-row, .shot, .gallery { display: grid; gap: 0.8rem; }
+    .preview-row { grid-template-columns: 180px minmax(0, 1fr); align-items: start; }
+    .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; }
+    .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    img.thumb, .shot img, .gallery img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 12px;
+      background: #0c0a08;
+    }
+    .file input { padding: 0.55rem; }
+    .shot, .gallery article {
+      padding: 0.7rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #100e0c;
+    }
+    .savebar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      justify-content: flex-end;
+      padding: 0.8rem 1rem;
+      background: rgba(12, 10, 8, 0.94);
+      border-top: 1px solid var(--line);
+    }
+    .status { margin-right: auto; color: var(--muted); align-self: center; }
+    [hidden] { display: none !important; }
+    @media (max-width: 800px) {
+      .fields, .preview-row, .shots, .gallery { grid-template-columns: 1fr; }
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .gallery { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 520px) {
+      .gallery { grid-template-columns: 1fr; }
+      .savebar { justify-content: stretch; }
+      .savebar button, .top-actions, .top-actions a, .top-actions button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <p class="brand">OB Photography<span>Admin</span></p>
+    <div class="top-actions" id="top-actions" hidden>
+      <a class="linkish" href="/" target="_blank" rel="noopener noreferrer">View site</a>
+      <button type="button" id="logout" class="quiet">Log out</button>
+    </div>
+  </header>
+
+  <section class="gate" id="gate">
+    <form class="card" id="auth-form">
+      <h1 id="auth-title">Sign in</h1>
+      <p class="note" id="auth-note">Use the password for this studio panel.</p>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required minlength="6" />
+      <p class="error" id="auth-error" role="alert"></p>
+      <button class="solid" type="submit" id="auth-submit">Continue</button>
+    </form>
+  </section>
+
+  <main id="app" hidden>
+    <form id="editor">
+      <section class="panel">
+        <h2>Links</h2>
+        <p class="note">These update the phone, email, Instagram, and WhatsApp buttons across the site.</p>
+        <div class="fields">
+          <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" inputmode="tel" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="instagram">Instagram link</label>
+            <input id="instagram" name="instagram" type="url" required />
+          </div>
+          <div>
+            <label for="instagramLabel">Instagram name</label>
+            <input id="instagramLabel" name="instagramLabel" required />
+          </div>
+          <div>
+            <label for="whatsapp">WhatsApp link</label>
+            <input id="whatsapp" name="whatsapp" type="url" required />
+          </div>
+          <div>
+            <label for="portraitCredit">Portrait credit</label>
+            <input id="portraitCredit" name="portraitCredit" required />
+          </div>
+          <div>
+            <label for="portraitCreditUrl">Portrait credit link</label>
+            <input id="portraitCreditUrl" name="portraitCreditUrl" type="url" required />
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>About photograph</h2>
+        <div class="preview-row">
+          <img class="thumb" id="about-preview" alt="" />
+          <div>
+            <label for="about-label">Caption</label>
+            <input id="about-label" required />
+            <label for="about-alt">Description</label>
+            <input id="about-alt" required />
+            <div class="file">
+              <label for="about-file">Replace photograph</label>
+              <input id="about-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Om Babhane portraits</h2>
+        <p class="note">These three photographs stay in the portrait carousel. They do not open in the lightbox.</p>
+        <div class="shots" id="portraits"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Wedding gallery</h2>
+        <p class="note">Add photographs, write a short description, and change their order. These open in the lightbox.</p>
+        <div class="gallery" id="gallery"></div>
+        <div class="file" style="margin-top: 0.9rem">
+          <label for="gallery-file">Add photographs</label>
+          <input id="gallery-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple />
+        </div>
+      </section>
+    </form>
+  </main>
+
+  <div class="savebar" id="savebar" hidden>
+    <p class="status" id="status"></p>
+    <button type="button" id="save" class="solid">Save changes</button>
+  </div>
+
+  <script>
+    const state = { about: {}, portraits: [], gallery: [] };
+    const gate = document.getElementById("gate");
+    const app = document.getElementById("app");
+    const authForm = document.getElementById("auth-form");
+    const authError = document.getElementById("auth-error");
+    let needsSetup = false;
+
+    const api = async (url, options = {}) => {
+      const response = await fetch(url, { credentials: "same-origin", ...options });
+      const data = await response.json().catch(() => null);
+      if (!data) throw new Error("Refresh this page. The admin server needs to be running.");
+      if (!response.ok) throw new Error(data.error || "Request failed");
+      return data;
+    };
+
+    const upload = async (file) => {
+      const body = new FormData();
+      body.append("photo", file);
+      const data = await api("/api/upload", { method: "POST", body });
+      return data.src;
+    };
+
+    const esc = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[char]));
+
+    const fillLinks = (links) => {
+      for (const [key, value] of Object.entries(links)) {
+        const field = document.getElementById(key);
+        if (field) field.value = value;
+      }
+    };
+
+    const renderAbout = () => {
+      document.getElementById("about-preview").src = state.about.src;
+      document.getElementById("about-label").value = state.about.label;
+      document.getElementById("about-alt").value = state.about.alt;
+    };
+
+    const renderPortraits = () => {
+      const root = document.getElementById("portraits");
+      root.innerHTML = state.portraits.map((item, index) => `
+        <article class="shot">
+          <img src="${esc(item.src)}" alt="">
+          <label>Description
+            <input data-portrait-alt="${index}" value="${esc(item.alt)}">
+          </label>
+          <label>Replace photograph
+            <input data-portrait-file="${index}" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+          </label>
+        </article>
+      `).join("");
+    };
+
+    const renderGallery = () => {
+      const root = document.getElementById("gallery");
+      root.innerHTML = state.gallery.map((item, index) => `
+        <article>
+          <img src="${esc(item.src)}" alt="">
+          <label>Description
+            <input data-gallery-alt="${index}" value="${esc(item.alt)}">
+          </label>
+          <div class="row-actions">
+            <button type="button" data-move="-1" data-index="${index}" ${index === 0 ? "disabled" : ""}>Up</button>
+            <button type="button" data-move="1" data-index="${index}" ${index === state.gallery.length - 1 ? "disabled" : ""}>Down</button>
+            <button type="button" class="quiet" data-remove="${index}">Remove</button>
+          </div>
+        </article>
+      `).join("");
+    };
+
+    const showApp = (content) => {
+      state.about = content.about;
+      state.portraits = content.portraits;
+      state.gallery = content.gallery;
+      fillLinks(content.links);
+      renderAbout();
+      renderPortraits();
+      renderGallery();
+      gate.hidden = true;
+      app.hidden = false;
+      document.getElementById("top-actions").hidden = false;
+      document.getElementById("savebar").hidden = false;
+    };
+
+    document.getElementById("portraits").addEventListener("input", (event) => {
+      const index = event.target.dataset.portraitAlt;
+      if (index !== undefined) state.portraits[index].alt = event.target.value;
+    });
+    document.getElementById("portraits").addEventListener("change", async (event) => {
+      const index = event.target.dataset.portraitFile;
+      const file = event.target.files?.[0];
+      if (index === undefined || !file) return;
+      event.target.disabled = true;
+      try {
+        state.portraits[index].src = await upload(file);
+        renderPortraits();
+      } catch (error) {
+        document.getElementById("status").textContent = error.message;
+        event.target.disabled = false;
+      }
+    });
+
+    document.getElementById("gallery").addEventListener("input", (event) => {
+      const index = event.target.dataset.galleryAlt;
+      if (index !== undefined) state.gallery[index].alt = event.target.value;
+    });
+    document.getElementById("gallery").addEventListener("click", (event) => {
+      const remove = event.target.dataset.remove;
+      const move = event.target.dataset.move;
+      const index = Number(event.target.dataset.index ?? remove);
+      if (remove !== undefined) state.gallery.splice(index, 1);
+      if (move) {
+        const next = index + Number(move);
+        if (next < 0 || next >= state.gallery.length) return;
+        const [item] = state.gallery.splice(index, 1);
+        state.gallery.splice(next, 0, item);
+      }
+      if (remove !== undefined || move) renderGallery();
+    });
+
+    document.getElementById("about-file").addEventListener("change", async (event) => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      event.target.disabled = true;
+      try {
+        state.about.src = await upload(file);
+        renderAbout();
+      } catch (error) {
+        document.getElementById("status").textContent = error.message;
+      }
+      event.target.disabled = false;
+    });
+
+    document.getElementById("gallery-file").addEventListener("change", async (event) => {
+      const files = [...event.target.files];
+      event.target.disabled = true;
+      try {
+        for (const file of files) {
+          const src = await upload(file);
+          state.gallery.push({ src, alt: "Wedding photograph" });
+        }
+        renderGallery();
+      } catch (error) {
+        document.getElementById("status").textContent = error.message;
+      }
+      event.target.value = "";
+      event.target.disabled = false;
+    });
+
+    document.getElementById("editor").addEventListener("submit", (event) => event.preventDefault());
+
+    document.getElementById("save").addEventListener("click", async () => {
+      const button = document.getElementById("save");
+      const status = document.getElementById("status");
+      button.disabled = true;
+      status.textContent = "Saving…";
+      const links = Object.fromEntries(new FormData(document.getElementById("editor")).entries());
+      state.about.label = document.getElementById("about-label").value.trim();
+      state.about.alt = document.getElementById("about-alt").value.trim();
+      try {
+        await api("/api/content", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ links, about: state.about, portraits: state.portraits, gallery: state.gallery })
+        });
+        status.textContent = "Saved. The site is updated.";
+      } catch (error) {
+        status.textContent = error.message;
+      }
+      button.disabled = false;
+    });
+
+    document.getElementById("logout").addEventListener("click", async () => {
+      await api("/api/logout", { method: "POST" });
+      location.reload();
+    });
+
+    authForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      authError.textContent = "";
+      const password = document.getElementById("password").value;
+      try {
+        await api(needsSetup ? "/api/setup" : "/api/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ password })
+        });
+        showApp(await api("/api/content"));
+      } catch (error) {
+        authError.textContent = error.message;
+      }
+    });
+
+    const start = async () => {
+      const session = await api("/api/session");
+      needsSetup = session.needsSetup;
+      if (needsSetup) {
+        document.getElementById("auth-title").textContent = "Create a password";
+        document.getElementById("auth-note").textContent = "This password is only for the admin panel on this computer.";
+        document.getElementById("password").autocomplete = "new-password";
+      }
+      if (session.authenticated) showApp(await api("/api/content"));
+    };
+    start().catch((error) => { authError.textContent = error.message; });
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "om-babhane-photography-and-films",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}

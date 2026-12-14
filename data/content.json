@@ -1,0 +1,104 @@
+{
+  "links": {
+    "phone": "9067863369",
+    "email": "ombabhane37@gmail.com",
+    "instagram": "https://instagram.com/obphotography_washim",
+    "instagramLabel": "@obphotography_washim",
+    "whatsapp": "https://wa.me/919067863369",
+    "portraitCredit": "@i_ashwiniraut",
+    "portraitCreditUrl": "https://www.instagram.com/i_ashwiniraut/"
+  },
+  "about": {
+    "src": "assets/Bride2.jpg",
+    "alt": "Bride in a red and green silk sari, photographed outdoors",
+    "label": "Wedding portrait · Washim"
+  },
+  "portraits": [
+    {
+      "src": "assets/Om-1.jpeg",
+      "alt": "Om Babhane seated outdoors at sunset"
+    },
+    {
+      "src": "assets/Om-2.jpeg",
+      "alt": "Om Babhane holding a cinema camera in the studio"
+    },
+    {
+      "src": "assets/Om-3.jpeg",
+      "alt": "Om Babhane with a camera on a gimbal in an open field"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/Bride2.jpg",
+      "alt": "Traditional wedding moment"
+    },
+    {
+      "src": "assets/Bride1.jpg",
+      "alt": "Traditional wedding moment"
+    },
+    {
+      "src": "assets/Bride3.jpg",
+      "alt": "Traditional wedding moment"
+    },
+    {
+      "src": "assets/photo2.jpg",
+      "alt": "Pre-wedding outdoor shoot"
+    },
+    {
+      "src": "assets/photo1.jpg",
+      "alt": "Wedding couple portrait"
+    },
+    {
+      "src": "assets/photo3.jpg",
+      "alt": "Bride posing"
+    },
+    {
+      "src": "assets/ob1.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob2.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob3.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob4.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob5.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob6.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob7.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob8.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/ob9.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/mangal1.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/mangal2.jpg",
+      "alt": "Wedding photograph"
+    },
+    {
+      "src": "assets/mangal3.jpg",
+      "alt": "Wedding photograph"
+    }
+  ]
+}

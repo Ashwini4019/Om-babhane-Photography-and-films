@@ -1,107 +1,712 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>OB Photography | Om Babhane Films & Photography</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="ob.css" />
 </head>
 <body>
 
-  <header>
-    <img src="assets/black.png" alt="OB Photography Logo" class="logo" />
-    <h1>🔸 OB Photography</h1>
-    <h2>Om Babhane Films & Photography</h2>
-    <p><em>"Capturing moments, crafting memories — your vision, our lens."</em></p>
+  <header class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Om Babhane Photography, home">
+        <span class="logo-mark" aria-hidden="true"></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="site-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#om">Om</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav-book" data-link="whatsapp" href="https://wa.me/919067863369" target="_blank" rel="noopener noreferrer">Book a date</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">Films &amp; photography · Washim</p>
+      <h1>Capturing moments,<br><em>crafting memories.</em></h1>
+      <p class="lede">Om Babhane Films &amp; Photography. Wedding stills, candid frames, and films that stay with the ritual — your vision, our lens.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#work">View our work</a>
+        <a class="btn btn-ghost" data-link="whatsapp" href="https://wa.me/919067863369" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <ul class="hero-meta">
+      <li>
+        <strong>Photography</strong>
+        <span>Candid &amp; traditional</span>
+      </li>
+      <li>
+        <strong>Wedding films</strong>
+        <span>Cinematic storytelling</span>
+      </li>
+      <li>
+        <strong>Albums</strong>
+        <span>Handcrafted keepsakes</span>
+      </li>
+    </ul>
   </header>
 
-  <section>
-    <h2>📸 About Us</h2>
-    <p>At OB Films, we specialize in crafting timeless wedding memories through elegant storytelling and creative vision. Our passion is not just to capture images, but to frame the essence of your unique story — beautifully and forever.</p>
-  </section>
-
-  <section>
-    <h2 class="center">💼 Our Services</h2>
-    <div class="services">
-      <p><strong>Wedding Photography</strong><br>Capturing your special day in timeless, elegant frames.</p>
-      <p><strong>Candid Photography</strong><br>Unscripted emotions and spontaneous moments, beautifully preserved.</p>
-      <p><strong>Wedding Films (Cinematic & Traditional)</strong><br>Your love story, told through powerful visuals and sound.</p>
-      <p><strong>Pre-wedding Shoots</strong><br>Create magical memories before the big day with styled romance.</p>
-      <p><strong>Traditional Videography</strong><br>Covering every ritual and tradition with clarity and care.</p>
-      <p><strong>Luxury Wedding Albums</strong><br>Handcrafted albums designed to tell your story forever.</p>
-      <p><strong>Event Coverage</strong><br>From engagements to receptions — every detail professionally covered.</p>
+  <section id="about" class="about">
+    <figure class="about-media">
+      <button type="button" class="frame">
+        <img src="assets/Bride2.jpg" alt="Bride in a red and green silk sari, photographed outdoors" />
+      </button>
+      <figcaption>
+        <span class="portrait-label">Wedding portrait · Washim</span>
+        <a class="portrait-credit" data-link="portrait" data-text="portrait" href="https://www.instagram.com/i_ashwiniraut/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+          @i_ashwiniraut
+        </a>
+      </figcaption>
+    </figure>
+    <div class="about-copy">
+      <p class="eyebrow">About the studio</p>
+      <h2>Framing the essence of your story.</h2>
+      <p class="about-lead">At OB Films, we specialize in crafting timeless wedding memories through elegant storytelling and creative vision.</p>
+      <p>Our passion is not just to capture images, but to frame the essence of your unique story — beautifully and forever.</p>
     </div>
   </section>
 
-  <section>
-    <h2>💍 Our Wedding Packages</h2>
-    <div class="packages">
-      <div>
-        <strong>🔠 Classic Package</strong>
+  <section id="om" class="om">
+    <div class="om-layout">
+    <div class="om-copy">
+      <p class="eyebrow">Who is Om Babhane?</p>
+      <h2>I'm Om Babhane.</h2>
+      <p class="om-lead">I don't just click pictures. I create reasons to fall in love with those moments all over again.</p>
+      <p>Weddings, candid emotions, cinematic frames — you name it, I'll make it memorable.</p>
+      <p>I'm passionate about my work, slightly obsessed with perfection, and probably more serious about your wedding pictures than you are. 😉</p>
+      <p>My philosophy? Don't judge my work by my words. Book me once, see the results, and let my photographs do the talking.</p>
+      <blockquote class="om-quote">I'm not here to be just another photographer on your contact list. I'm here to become the last one you'll ever need.</blockquote>
+      <ul class="om-marks">
+        <li>Good frames</li>
+        <li>Happy clients</li>
+        <li>Zero boring memories</li>
+      </ul>
+      <p class="om-close">Let's make memories worth showing off.</p>
+      <a class="btn btn-gold" data-link="whatsapp" href="https://wa.me/919067863369" target="_blank" rel="noopener noreferrer">Book a date</a>
+    </div>
+
+    <div class="om-portrait">
+    <div class="om-stage" aria-roledescription="carousel" aria-label="Portraits of Om Babhane">
+      <div class="om-viewport">
+        <figure class="om-shot is-active">
+          <div class="om-pan">
+            <img src="assets/Om-1.jpeg" alt="Om Babhane seated outdoors at sunset" />
+          </div>
+        </figure>
+        <figure class="om-shot">
+          <div class="om-pan">
+            <img src="assets/Om-2.jpeg" alt="Om Babhane holding a cinema camera in the studio" />
+          </div>
+        </figure>
+        <figure class="om-shot">
+          <div class="om-pan">
+            <img src="assets/Om-3.jpeg" alt="Om Babhane with a camera on a gimbal in an open field" />
+          </div>
+        </figure>
+      </div>
+      <button class="om-arrow om-arrow-prev" type="button" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="om-arrow om-arrow-next" type="button" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="om-dots" role="tablist" aria-label="Choose a portrait">
+      <button class="om-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Show sunset portrait"></button>
+      <button class="om-dot" type="button" role="tab" aria-selected="false" aria-label="Show studio portrait"></button>
+      <button class="om-dot" type="button" role="tab" aria-selected="false" aria-label="Show field portrait"></button>
+    </div>
+    <div class="om-caption">
+      <p class="om-caption-name">Om Babhane</p>
+      <p class="om-caption-role">Founder &amp; Creative Director</p>
+      <p class="om-caption-tag">Capturing moments, crafting memories.</p>
+    </div>
+    </div>
+    </div>
+
+    <div id="team" class="team">
+      <h2>Not a one-man show.</h2>
+      <p class="team-lead">Different talents, one vision, and a shared obsession with getting the perfect shot.</p>
+      <button class="team-toggle" type="button" aria-expanded="false" aria-controls="team-panel">
+        <span>Meet the Dream Team</span>
+        <span class="team-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <div class="team-panel" id="team-panel" inert>
+        <div class="team-panel-inner">
+          <div class="team-roles">
+            <div class="role">
+              <button type="button" aria-expanded="false" aria-controls="role-candid">
+                <span class="role-index">01</span>
+                <span class="role-name">Candid</span>
+                <span class="role-hint">Unscripted moments</span>
+              </button>
+              <div class="role-detail" id="role-candid">
+                <p>Unscripted emotions and spontaneous moments, beautifully preserved.</p>
+              </div>
+            </div>
+            <div class="role">
+              <button type="button" aria-expanded="false" aria-controls="role-films">
+                <span class="role-index">02</span>
+                <span class="role-name">Films</span>
+                <span class="role-hint">Picture and sound</span>
+              </button>
+              <div class="role-detail" id="role-films">
+                <p>Cinematic and traditional films, so the wedding can be watched the way it felt.</p>
+              </div>
+            </div>
+            <div class="role">
+              <button type="button" aria-expanded="false" aria-controls="role-rituals">
+                <span class="role-index">03</span>
+                <span class="role-name">Rituals</span>
+                <span class="role-hint">Every tradition</span>
+              </button>
+              <div class="role-detail" id="role-rituals">
+                <p>Covering every ritual and tradition with clarity and care.</p>
+              </div>
+            </div>
+            <div class="role">
+              <button type="button" aria-expanded="false" aria-controls="role-albums">
+                <span class="role-index">04</span>
+                <span class="role-name">Albums</span>
+                <span class="role-hint">The story, bound</span>
+              </button>
+              <div class="role-detail" id="role-albums">
+                <p>Handcrafted albums designed to tell your story forever.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services-section">
+    <div class="services-intro">
+      <p class="eyebrow">Our services</p>
+      <h2>Every part of the wedding, held with care.</h2>
+      <p class="services-lead">Photography, films, albums, and the gatherings around the wedding day.</p>
+    </div>
+    <ol class="service-list">
+      <li>
+        <h3>Wedding Photography</h3>
+        <p>Capturing your special day in timeless, elegant frames.</p>
+      </li>
+      <li>
+        <h3>Candid Photography</h3>
+        <p>Unscripted emotions and spontaneous moments, beautifully preserved.</p>
+      </li>
+      <li>
+        <h3>Wedding Films</h3>
+        <p>Cinematic and traditional. Your love story, told through visuals and sound.</p>
+      </li>
+      <li>
+        <h3>Pre-wedding Shoots</h3>
+        <p>Create magical memories before the big day with styled romance.</p>
+      </li>
+      <li>
+        <h3>Traditional Videography</h3>
+        <p>Covering every ritual and tradition with clarity and care.</p>
+      </li>
+      <li>
+        <h3>Luxury Wedding Albums</h3>
+        <p>Handcrafted albums designed to tell your story forever.</p>
+      </li>
+      <li>
+        <h3>Event Coverage</h3>
+        <p>From engagements to receptions — every detail professionally covered.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="packages" class="packages-section">
+    <div class="packages-intro">
+      <p class="eyebrow">Wedding packages</p>
+      <h2>Our Wedding Packages</h2>
+    </div>
+    <ol class="package-list">
+      <li>
+        <span>01</span>
+        <h3>Classic Package</h3>
         <p>Traditional photography and videography covering the main wedding day events.</p>
-      </div>
-      <div>
-        <strong>🟡 Premium Package</strong>
+      </li>
+      <li>
+        <span>02</span>
+        <h3>Premium Package</h3>
         <p>A blend of candid and traditional photography, cinematic wedding film, pre-wedding shoot, and a customized wedding album.</p>
-      </div>
-      <div>
-        <strong>🔹 Luxury Package</strong>
+      </li>
+      <li>
+        <span>03</span>
+        <h3>Luxury Package</h3>
         <p>Complete wedding event coverage including expert candid shots, cinematic storytelling, handcrafted albums, and digital films.</p>
-      </div>
-    </div>
+      </li>
+    </ol>
   </section>
 
-  <section>
-    <h2>📷 Our Work</h2>
-    <h3>The Brides and Grooms of Om Babhane</h3>
+  <section id="work" class="work">
+    <div class="work-intro">
+      <p class="eyebrow">Our work</p>
+      <h2>The brides and grooms of <span>The Om Babhane.</span></h2>
+    </div>
     <div class="gallery">
-      <img src="assets/Bride2.jpg" alt="Traditional Wedding Moment" loading="lazy">
-      <img src="assets/Bride1.jpg" alt="Traditional Wedding Moment" loading="lazy">
-      <img src="assets/Bride3.jpg" alt="Traditional Wedding Moment" loading="lazy">
-      <img src="assets/photo2.jpg" alt="Pre-wedding Outdoor Shoot" loading="lazy">
-      <img src="assets/photo1.jpg" alt="Wedding Couple Portrait" loading="lazy">
-      <img src="assets/photo3.jpg" alt="Bride Posing" loading="lazy">
-      <img src="assets/ob1.jpg" alt="" loading="lazy">
-      <img src="assets/ob2.jpg" alt="" loading="lazy">
-      <img src="assets/ob3.jpg" alt="" loading="lazy">
-      <img src="assets/ob4.jpg" alt="" loading="lazy">
-      <img src="assets/ob5.jpg" alt="" loading="lazy">
-      <img src="assets/ob6.jpg" alt="" loading="lazy">
-      <img src="assets/ob7.jpg" alt="" loading="lazy">
-      <img src="assets/ob8.jpg" alt="" loading="lazy">
-      <img src="assets/ob9.jpg" alt="" loading="lazy">
-      <img src="assets/mangal1.jpg" alt="" loading="lazy">
-      <img src="assets/mangal2.jpg" alt="" loading="lazy">
-      <img src="assets/mangal3.jpg" alt="" loading="lazy">
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/Bride2.jpg" alt="Traditional wedding moment"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/Bride1.jpg" alt="Traditional wedding moment"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/Bride3.jpg" alt="Traditional wedding moment"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/photo2.jpg" alt="Pre-wedding outdoor shoot"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/photo1.jpg" alt="Wedding couple portrait"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/photo3.jpg" alt="Bride posing"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob1.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob2.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob3.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob4.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob5.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob6.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob7.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob8.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/ob9.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/mangal1.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/mangal2.jpg" alt="Wedding photograph"></button>
+      <button type="button" class="gallery-item"><img loading="lazy" src="assets/mangal3.jpg" alt="Wedding photograph"></button>
     </div>
   </section>
 
-  <section class="contact">
-    <h2>📞 Contact Us</h2>
-    <p><strong>Phone:</strong> <a href="tel:9067863369">9067863369</a></p>
-    <a href="https://wa.me/919067863369" target="_blank" class="cta-button">Chat on WhatsApp</a><br><br>
-    <p><strong>Email:</strong> <a href="mailto:ombabhane37@gmail.com">ombabhane37@gmail.com</a></p>
-    <p><strong>Instagram:</strong> <a href="https://instagram.com/obphotography_washim" target="_blank">@obphotography_washim</a></p>
+  <section id="contact" class="contact">
+    <div class="contact-intro">
+      <p class="eyebrow">Contact</p>
+      <h2>Contact Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-details">
+        <p><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h2.2l1 2.6-1.6 1a11 11 0 0 0 5.3 5.3l1-1.6 2.6 1V18a1.8 1.8 0 0 1-2 1.8A14.5 14.5 0 0 1 4.2 7.5 1.8 1.8 0 0 1 6 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Phone</span><a data-link="phone" data-text="phone" href="tel:9067863369">9067863369</a></p>
+        <p><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Email</span><a data-link="email" data-text="email" href="mailto:ombabhane37@gmail.com">ombabhane37@gmail.com</a></p>
+        <p><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</span><a data-link="instagram" data-text="instagram" href="https://instagram.com/obphotography_washim" target="_blank" rel="noopener noreferrer">@obphotography_washim</a></p>
+        <a class="btn btn-gold" data-link="whatsapp" href="https://wa.me/919067863369" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 17.4 4.8 20.2a.5.5 0 0 0 .5.7l2.9-.8A8.2 8.2 0 1 0 6.4 17.4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10.2c.3 1.7 1.9 3.2 3.5 3.5.5.1.7-.1 1-.4l.4-.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Chat on WhatsApp</a>
+      </div>
+      <form data-email-form action="mailto:ombabhane37@gmail.com" method="POST" enctype="text/plain">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
 
-    <form action="mailto:ombabhane37@gmail.com" method="POST" enctype="text/plain">
-      <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" required>
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
 
-      <label for="email">Your Email</label>
-      <input type="email" id="email" name="email" required>
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
 
-      <label for="message">Your Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <button type="submit" class="cta-button">Send Inquiry</button>
-    </form>
+        <button type="submit" class="btn btn-gold">Send Inquiry</button>
+      </form>
+    </div>
   </section>
 
   <footer aria-label="Footer">
+    <p class="footer-name">OB Photography</p>
+    <p>Om Babhane Films &amp; Photography · Washim</p>
+    <p class="footer-links">
+      <a data-link="phone" data-text="phone" href="tel:9067863369"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h2.2l1 2.6-1.6 1a11 11 0 0 0 5.3 5.3l1-1.6 2.6 1V18a1.8 1.8 0 0 1-2 1.8A14.5 14.5 0 0 1 4.2 7.5 1.8 1.8 0 0 1 6 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>9067863369</a>
+      <a data-link="instagram" href="https://instagram.com/obphotography_washim" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+      <a data-link="whatsapp" href="https://wa.me/919067863369" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 17.4 4.8 20.2a.5.5 0 0 0 .5.7l2.9-.8A8.2 8.2 0 1 0 6.4 17.4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10.2c.3 1.7 1.9 3.2 3.5 3.5.5.1.7-.1 1-.4l.4-.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>WhatsApp</a>
+    </p>
     <p>&copy; 2025 OB Photography. All rights reserved.</p>
-</footer>
+    <p class="footer-admin"><a href="admin.html">Admin</a></p>
+    <div class="footer-credit">
+      <p class="footer-credit-label">Designed &amp; Developed By</p>
+      <p class="footer-credit-name">Ashwini Raut</p>
+      <p class="footer-credit-role">Frontend Engineer</p>
+      <p class="footer-credit-links">
+        <a href="mailto:ashwini18jan@gmail.com">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          ashwini18jan@gmail.com
+        </a>
+        <a href="tel:8767278963">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h2.2l1 2.6-1.6 1a11 11 0 0 0 5.3 5.3l1-1.6 2.6 1V18a1.8 1.8 0 0 1-2 1.8A14.5 14.5 0 0 1 4.2 7.5 1.8 1.8 0 0 1 6 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          8767278963
+        </a>
+      </p>
+    </div>
+  </footer>
 
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph">
+    <button type="button" class="lightbox-backdrop" tabindex="-1" aria-label="Close photograph"></button>
+    <button type="button" class="lightbox-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" class="lightbox-arrow lightbox-prev" aria-label="Previous photograph">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox-frame">
+      <img alt="">
+      <figcaption class="lightbox-count"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-arrow lightbox-next" aria-label="Next photograph">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script>
+    const nav = document.querySelector(".nav");
+    const navToggle = document.querySelector(".nav-toggle");
+
+    navToggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("is-open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+
+    nav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("is-open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "Open menu");
+      });
+    });
+
+    const om = document.querySelector(".om");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const escapeText = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[char]));
+
+    const setAnchorText = (anchor, value) => {
+      const node = [...anchor.childNodes].find((child) => child.nodeType === Node.TEXT_NODE && child.textContent.trim());
+      if (node) node.textContent = value;
+    };
+
+    const applySiteContent = async () => {
+      try {
+        const response = await fetch("/api/content");
+        if (!response.ok) return;
+        const content = await response.json();
+        const links = content.links || {};
+        document.querySelectorAll('[data-link="whatsapp"]').forEach((anchor) => { anchor.href = links.whatsapp; });
+        document.querySelectorAll('[data-link="phone"]').forEach((anchor) => {
+          anchor.href = `tel:${links.phone}`;
+          if (anchor.dataset.text) setAnchorText(anchor, links.phone);
+        });
+        document.querySelectorAll('[data-link="email"]').forEach((anchor) => {
+          anchor.href = `mailto:${links.email}`;
+          if (anchor.dataset.text) setAnchorText(anchor, links.email);
+        });
+        document.querySelectorAll('[data-link="instagram"]').forEach((anchor) => {
+          anchor.href = links.instagram;
+          if (anchor.dataset.text) setAnchorText(anchor, links.instagramLabel);
+        });
+        document.querySelectorAll('[data-link="portrait"]').forEach((anchor) => {
+          anchor.href = links.portraitCreditUrl;
+          if (anchor.dataset.text) setAnchorText(anchor, ` ${links.portraitCredit}`);
+        });
+        const form = document.querySelector("[data-email-form]");
+        if (form && links.email) form.action = `mailto:${links.email}`;
+
+        const aboutImg = document.querySelector(".about-media img");
+        if (aboutImg && content.about?.src) {
+          aboutImg.src = content.about.src;
+          aboutImg.alt = content.about.alt || aboutImg.alt;
+          const label = document.querySelector(".portrait-label");
+          if (label && content.about.label) label.textContent = content.about.label;
+        }
+
+        document.querySelectorAll(".om-shot img").forEach((img, index) => {
+          const portrait = content.portraits?.[index];
+          if (!portrait?.src) return;
+          img.src = portrait.src;
+          img.alt = portrait.alt || img.alt;
+        });
+
+        const gallery = document.querySelector(".gallery");
+        if (gallery && Array.isArray(content.gallery)) {
+          gallery.innerHTML = content.gallery.map((item) => (
+            `<button type="button" class="gallery-item"><img loading="lazy" src="${escapeText(item.src)}" alt="${escapeText(item.alt || "Wedding photograph")}"></button>`
+          )).join("");
+          document.querySelector(".work")?.classList.add("is-in");
+        }
+      } catch {
+        /* The page already shows the current photographs and links. */
+      }
+    };
+
+    applySiteContent();
+
+    if (om && reduceMotion) {
+      om.classList.add("is-in");
+    }
+
+    if (om && !reduceMotion) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) om.classList.add("is-in");
+        });
+      }, { threshold: 0.22 });
+      observer.observe(om);
+    }
+
+    const stage = document.querySelector(".om-stage");
+    const portrait = document.querySelector(".om-portrait");
+    if (stage && portrait) {
+      const slides = [...stage.querySelectorAll(".om-shot")];
+      const dots = [...portrait.querySelectorAll(".om-dot")];
+      const delay = 3500;
+      let index = 0;
+      let timer = 0;
+      let paused = false;
+
+      const show = (next) => {
+        index = (next + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          const active = i === index;
+          slide.classList.toggle("is-active", active);
+          slide.setAttribute("aria-hidden", active ? "false" : "true");
+        });
+        dots.forEach((dot, i) => {
+          const active = i === index;
+          dot.classList.toggle("is-active", active);
+          dot.setAttribute("aria-selected", active ? "true" : "false");
+        });
+      };
+
+      const stop = () => window.clearInterval(timer);
+      const start = () => {
+        stop();
+        if (reduceMotion || paused) return;
+        timer = window.setInterval(() => show(index + 1), delay);
+      };
+
+      portrait.addEventListener("mouseenter", () => {
+        paused = true;
+        stop();
+      });
+      portrait.addEventListener("mouseleave", () => {
+        paused = false;
+        start();
+      });
+      portrait.addEventListener("focusin", (event) => {
+        if (!event.target.matches(":focus-visible")) return;
+        paused = true;
+        stop();
+      });
+      portrait.addEventListener("focusout", () => {
+        paused = false;
+        start();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener("click", () => {
+          show(i);
+          start();
+        });
+      });
+
+      stage.querySelector(".om-arrow-prev").addEventListener("click", () => {
+        show(index - 1);
+        start();
+      });
+      stage.querySelector(".om-arrow-next").addEventListener("click", () => {
+        show(index + 1);
+        start();
+      });
+
+      let touchX = 0;
+      let touchY = 0;
+      stage.addEventListener("touchstart", (event) => {
+        touchX = event.changedTouches[0].clientX;
+        touchY = event.changedTouches[0].clientY;
+        paused = true;
+        stop();
+      }, { passive: true });
+      stage.addEventListener("touchend", (event) => {
+        const dx = event.changedTouches[0].clientX - touchX;
+        const dy = event.changedTouches[0].clientY - touchY;
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) {
+          show(index + (dx < 0 ? 1 : -1));
+        }
+        paused = false;
+        start();
+      }, { passive: true });
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) stop();
+        else start();
+      });
+
+      show(0);
+      start();
+    }
+
+    const team = document.querySelector(".team");
+    const teamToggle = document.querySelector(".team-toggle");
+    const teamPanel = document.getElementById("team-panel");
+
+    const setTeamOpen = (open) => {
+      team.classList.toggle("is-open", open);
+      teamToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      teamPanel.inert = !open;
+      if (!open) {
+        team.querySelectorAll(".role.is-open").forEach((role) => {
+          role.classList.remove("is-open");
+          role.querySelector("button").setAttribute("aria-expanded", "false");
+        });
+      }
+    };
+
+    teamToggle.addEventListener("click", () => {
+      setTeamOpen(!team.classList.contains("is-open"));
+    });
+
+    document.querySelectorAll('a[href="#team"]').forEach((link) => {
+      link.addEventListener("click", () => setTeamOpen(true));
+    });
+
+    if (window.location.hash === "#team") setTeamOpen(true);
+
+    team.querySelectorAll(".role > button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const role = button.parentElement;
+        const willOpen = !role.classList.contains("is-open");
+        team.querySelectorAll(".role.is-open").forEach((item) => {
+          item.classList.remove("is-open");
+          item.querySelector("button").setAttribute("aria-expanded", "false");
+        });
+        if (willOpen) {
+          role.classList.add("is-open");
+          button.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    document.querySelectorAll(".packages-section, .work").forEach((section) => {
+      if (reduceMotion) {
+        section.classList.add("is-in");
+        return;
+      }
+      const reveal = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          section.classList.add("is-in");
+          reveal.disconnect();
+        });
+      }, { threshold: 0.12 });
+      reveal.observe(section);
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = lightbox.querySelector("img");
+    const lightboxCount = lightbox.querySelector(".lightbox-count");
+    const photoList = () => [...document.querySelectorAll(".about-media img, .gallery img")];
+    let current = 0;
+    let token = 0;
+    let opener = null;
+    let closing = false;
+
+    const showPhoto = (index) => {
+      const photos = photoList();
+      if (!photos.length) return;
+      current = (index + photos.length) % photos.length;
+      const source = photos[current];
+      const src = source.currentSrc || source.src;
+      const id = ++token;
+      lightboxImg.classList.remove("is-shown");
+      const apply = () => {
+        if (id !== token) return;
+        lightboxImg.src = src;
+        lightboxImg.alt = source.alt || "Wedding photograph";
+        requestAnimationFrame(() => lightboxImg.classList.add("is-shown"));
+      };
+      const loader = new Image();
+      loader.onload = apply;
+      loader.src = src;
+      if (loader.complete) apply();
+      lightboxCount.textContent = (current + 1) + " / " + photos.length;
+    };
+
+    const openLightbox = (index, trigger) => {
+      opener = trigger;
+      closing = false;
+      lightbox.hidden = false;
+      lightbox.classList.remove("is-open");
+      document.documentElement.classList.add("lightbox-open");
+      document.body.classList.add("lightbox-open");
+      showPhoto(index);
+      void lightbox.offsetWidth;
+      lightbox.classList.add("is-open");
+      lightbox.querySelector(".lightbox-close").focus();
+    };
+
+    const closeLightbox = () => {
+      if (lightbox.hidden || closing) return;
+      closing = true;
+      lightbox.classList.remove("is-open");
+      document.documentElement.classList.remove("lightbox-open");
+      document.body.classList.remove("lightbox-open");
+      window.setTimeout(() => {
+        lightbox.hidden = true;
+        lightboxImg.classList.remove("is-shown");
+        lightboxImg.removeAttribute("src");
+        closing = false;
+        if (opener) opener.focus();
+      }, reduceMotion ? 0 : 360);
+    };
+
+    document.addEventListener("click", (event) => {
+      const trigger = event.target.closest(".gallery-item, .about-media .frame");
+      if (!trigger) return;
+      const img = trigger.querySelector("img");
+      const index = photoList().indexOf(img);
+      if (index < 0) return;
+      openLightbox(index, trigger);
+    });
+
+    lightbox.querySelector(".lightbox-backdrop").addEventListener("click", closeLightbox);
+    lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
+    lightbox.querySelector(".lightbox-prev").addEventListener("click", () => showPhoto(current - 1));
+    lightbox.querySelector(".lightbox-next").addEventListener("click", () => showPhoto(current + 1));
+
+    document.addEventListener("keydown", (event) => {
+      if (!lightbox.classList.contains("is-open")) return;
+      if (event.key === "Escape") closeLightbox();
+      if (event.key === "ArrowLeft") showPhoto(current - 1);
+      if (event.key === "ArrowRight") showPhoto(current + 1);
+      if (event.key !== "Tab") return;
+      const focusable = [...lightbox.querySelectorAll("button:not([tabindex='-1'])")];
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!first || !last) return;
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+
+    let swipeX = 0;
+    lightbox.addEventListener("touchstart", (event) => {
+      swipeX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    lightbox.addEventListener("touchend", (event) => {
+      if (!lightbox.classList.contains("is-open")) return;
+      const dx = event.changedTouches[0].clientX - swipeX;
+      if (Math.abs(dx) > 42) showPhoto(current + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  </script>
 
 </body>
 </html>
